@@ -15,10 +15,10 @@ public:
          
         for(int i=0;i<n;i++){
             for(int j=0;j<n;j++){
-               if(nums[i][j]==1 && i!=j){
-                  adj[i].push_back(j);
-                  adj[j].push_back(i);
-               }
+                if(nums[i][j]==1 && i!=j){
+                   adj[i].push_back(j);
+                   adj[j].push_back(i);
+                }
             }
         }
 
